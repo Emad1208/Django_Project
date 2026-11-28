@@ -183,3 +183,4 @@ cython_debug/
 
 
 statics/
+/templates/blogs/test.html

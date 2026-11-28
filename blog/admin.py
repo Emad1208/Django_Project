@@ -1,6 +1,11 @@
 from django.contrib import admin
 
-from blog.models import Post
+from blog.models import Post, Category
+
+# @admin.register(Category)
+# class CategoryAdmin(admin.ModelAdmin):
+#     search_fields = ('name')
+admin.site.register(Category)
 
 @admin.register(Post)
 class PostAdmin(admin.ModelAdmin):
